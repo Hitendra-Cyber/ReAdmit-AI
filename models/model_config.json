@@ -1,0 +1,23 @@
+{
+    "feature_names": [
+        "age",
+        "length_of_stay",
+        "num_comorbidities",
+        "num_previous_admissions",
+        "charlson_comorbidity_index",
+        "icu_stay",
+        "diagnosis_severity",
+        "discharge_type",
+        "department",
+        "gender_Male",
+        "gender_Other",
+        "age_x_comorbidity",
+        "los_x_severity"
+    ],
+    "class_labels": [
+        "Not Readmitted",
+        "Readmitted"
+    ],
+    "threshold": 0.5,
+    "expected_value": 0.0719265565276146
+}

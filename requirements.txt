@@ -1,0 +1,62 @@
+# =============================================================================
+# ReAdmit AI — Patient 30-Day Readmission Risk Predictor
+# Production Requirements File (Python 3.10+)
+# Indian Hospitals Clinical Intelligence Platform
+# Author: Hitendra Singh Panwar | Date: 23 May 2026
+# =============================================================================
+
+# ---------------------------------------------------------------------------
+# GROUP 1: DASHBOARD & WEB APPLICATION
+# Streamlit powers the multi-page clinical dashboard UI. Plotly provides all
+# interactive, hospital-grade chart visualizations (gauges, waterfall, ROC etc.)
+# ---------------------------------------------------------------------------
+streamlit==1.32.0
+plotly==5.19.0
+
+# ---------------------------------------------------------------------------
+# GROUP 2: CORE DATA SCIENCE STACK
+# Pandas and NumPy handle all tabular patient data operations. SciPy provides
+# the KS-test statistical drift detection used by the monitoring module.
+# ---------------------------------------------------------------------------
+pandas==2.2.0
+numpy==1.26.4
+scipy==1.12.0
+
+# ---------------------------------------------------------------------------
+# GROUP 3: MACHINE LEARNING MODELS & PIPELINES
+# Scikit-learn provides the preprocessing Pipeline, Calibration, and
+# evaluation metrics. XGBoost is our primary gradient-boosting classifier.
+# SHAP provides game-theoretic TreeExplainer for clinical decision transparency.
+# Joblib handles all model artifact serialization to disk.
+# ---------------------------------------------------------------------------
+scikit-learn==1.4.1.post1
+xgboost==2.0.3
+shap==0.45.0
+joblib==1.3.2
+
+# ---------------------------------------------------------------------------
+# GROUP 4: FEATURE ENGINEERING & DATA VALIDATION
+# Feature-engine provides the MeanEncoder (Target Encoding) for the department
+# column. Pandera enforces strict schema validation on bulk CSV patient uploads,
+# ensuring clinical data integrity before predictions are run.
+# ---------------------------------------------------------------------------
+feature-engine==1.6.2
+pandera==0.18.3
+
+# ---------------------------------------------------------------------------
+# GROUP 5: EXPERIMENT TRACKING & MODEL LIFECYCLE
+# MLflow provides full model experiment tracking, metric logging, artifact
+# registry, and model versioning for MLOps governance in hospital deployments.
+# ---------------------------------------------------------------------------
+mlflow==2.11.1
+
+# ---------------------------------------------------------------------------
+# GROUP 6: SYNTHETIC DATA GENERATION
+# SDV (Synthetic Data Vault) generates privacy-preserving synthetic patient
+# datasets for system testing, model validation, and stakeholder demos without
+# exposing real Protected Health Information (PHI).
+# Faker provides realistic Indian-locale identifiers (names, Aadhaar-format IDs)
+# for synthetic dataset seeding and test fixture generation.
+# ---------------------------------------------------------------------------
+sdv==1.10.0
+faker==24.0.0
